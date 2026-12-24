@@ -20,13 +20,16 @@ code { font-family: ui-monospace, Consolas, monospace; }
 .lf-systems a { display: block; font-weight: 650; }
 .lf-systems p { margin: .35rem 0; }
 .lf-scroll { overflow-x: auto; }
-.lf-parts { width: 100%; border-collapse: collapse; }
+.lf-parts { width: 100%; min-width: 34rem; border-collapse: collapse; }
 .lf-parts th { text-align: left; font-weight: 600; }
 .lf-parts th, .lf-parts td { padding: .6rem .75rem .6rem 0; vertical-align: top; }
 .lf-parts tbody tr:not(.lf-notes) { border-top: 1px solid var(--line); }
 .lf-parts tbody th small { display: block; font-weight: 400; }
 .lf-notes td { padding-top: 0; color: var(--soft); }
-.lf-notes p { margin: 0 0 .35rem; max-width: 48rem; }
+/* On a phone the table scrolls sideways, and the names and notes stay in view. */
+.lf-parts tbody th { position: sticky; left: 0; background: var(--bg); }
+.lf-notes p { margin: 0 0 .35rem; max-width: min(48rem, 100vw - 3.5rem); position: sticky; left: 0; width: fit-content; }
+.lf-advice { overflow-wrap: anywhere; }
 .lf-v { white-space: nowrap; }
 .lf-ready { color: var(--ready); } .lf-check { color: var(--check); } .lf-step { color: var(--step); } .lf-missing { color: var(--missing); }
 footer { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }

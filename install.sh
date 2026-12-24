@@ -12,8 +12,7 @@ fail() { echo "error: $*" >&2; exit 1; }
 [ "$(uname -s)" = Linux ] || fail "this installer is for Linux. Elsewhere: cargo install linuxfit --locked"
 case $(uname -m) in
   x86_64 | amd64) arch=x64 ;;
-  aarch64 | arm64) arch=arm64 ;;
-  *) fail "no build for $(uname -m). Use: cargo install linuxfit --locked" ;;
+  *) fail "the driver tables are for PCs with an Intel or AMD processor, not for $(uname -m)" ;;
 esac
 
 if command -v curl >/dev/null 2>&1; then

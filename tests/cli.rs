@@ -135,7 +135,7 @@ fn a_saved_list_gives_the_same_answer() {
     let folder = Folder::new("save");
     let file = folder.file("parts.json");
     let here = linuxfit(&["--json"]);
-    if here.status.code() == Some(2) {
+    if here.stdout.is_empty() {
         // A container without devices says so, and that is an answer as well.
         assert!(text(&here.stderr).starts_with("linuxfit: "));
         return;
