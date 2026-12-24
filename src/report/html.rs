@@ -48,16 +48,16 @@ fn body(report: &Report, h: &mut String) -> std::fmt::Result {
     writeln!(h, r#"<ol class="lf-systems">"#)?;
     for s in &report.summary {
         let system = &report.tables.systems[s.system];
-        let mut needs = format!("Linux {}", system.kernel.split('-').next().unwrap_or(""));
+        let mut needs = format!("Linux {}", system.kernel.split(['-', '+']).next().unwrap_or(""));
         if system.memory.0 > 0 {
             write!(needs, " · asks for {} GB of memory and {} GB of disk", system.memory.0, system.disk)?;
         }
         writeln!(
             h,
-            r#"<li><a href="{}">{}</a> {}<p>{}</p><small>{}</small></li>"#,
+            r#"<li><a href="{}">{}</a><p class="lf-{}">{}</p><small>{}</small></li>"#,
             safe(&system.site),
             safe(&system.name),
-            cell(s.verdict),
+            s.verdict.id(),
             safe(&sentence(&s.line)),
             safe(&needs)
         )?;

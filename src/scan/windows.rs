@@ -83,9 +83,14 @@ fn entry(id: &str) -> Option<Entry> {
         return None;
     }
     let one = |key| property(node, key).into_iter().next();
+    let class = one(CLASS).unwrap_or_default();
+    // A phone on a cable is no part of the computer, and its name is often a person's.
+    if class == "WPD" {
+        return None;
+    }
     Some(Entry {
         name: one(FRIENDLY_NAME).or_else(|| one(DESCRIPTION)).unwrap_or_default(),
-        class: one(CLASS).unwrap_or_default(),
+        class,
         hardware: property(node, HARDWARE_IDS),
         compatible: property(node, COMPATIBLE_IDS),
     })
