@@ -1,0 +1,114 @@
+[
+ {
+  "Name": "AMD Radeon(TM) 820M",
+  "PNPClass": "Display",
+  "HardwareID": [
+   "PCI\\VEN_1002&DEV_1902&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_1002&DEV_1902&CC_030000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_030000&DT_0"
+  ]
+ },
+ {
+  "Name": "MediaTek Wi-Fi 6E MT7902 Wireless LAN Card",
+  "PNPClass": "Net",
+  "HardwareID": [
+   "PCI\\VEN_14C3&DEV_7902&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_14C3&DEV_7902&CC_028000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_028000&DT_0"
+  ]
+ },
+ {
+  "Name": "MediaTek Bluetooth Adapter",
+  "PNPClass": "Bluetooth",
+  "HardwareID": [
+   "USB\\VID_13D3&PID_3579&REV_0001",
+   "USB\\VID_13D3&PID_3579"
+  ],
+  "CompatibleID": [
+   "USB\\Class_e0&SubClass_01&Prot_01"
+  ]
+ },
+ {
+  "Name": "Standard NVM Express Controller",
+  "PNPClass": "SCSIAdapter",
+  "HardwareID": [
+   "PCI\\VEN_144D&DEV_A80C&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_144D&DEV_A80C&CC_010802"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_010802&DT_0"
+  ]
+ },
+ {
+  "Name": "High Definition Audio Controller",
+  "PNPClass": "System",
+  "HardwareID": [
+   "PCI\\VEN_1022&DEV_15E3&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_1022&DEV_15E3&CC_040300"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_040300&DT_0"
+  ]
+ },
+ {
+  "Name": "Integrated Camera",
+  "PNPClass": "Camera",
+  "HardwareID": [
+   "USB\\VID_04F2&PID_B7E0&REV_0001&MI_00",
+   "USB\\VID_04F2&PID_B7E0&MI_00"
+  ],
+  "CompatibleID": [
+   "USB\\Class_0e&SubClass_01&Prot_00"
+  ]
+ },
+ {
+  "Name": "Goodix MOC Fingerprint",
+  "PNPClass": "Biometric",
+  "HardwareID": [
+   "USB\\VID_27C6&PID_5F10&REV_0001",
+   "USB\\VID_27C6&PID_5F10"
+  ],
+  "CompatibleID": [
+   "USB\\Class_ff&SubClass_00&Prot_00"
+  ]
+ },
+ {
+  "Name": "I2C HID Device",
+  "PNPClass": "HIDClass",
+  "HardwareID": [
+   "ACPI\\VEN_ELAN&DEV_0676",
+   "ACPI\\ELAN0676",
+   "*ELAN0676"
+  ],
+  "CompatibleID": [
+   "ACPI\\PNP0C50",
+   "PNP0C50"
+  ]
+ },
+ {
+  "Name": "USB xHCI Compliant Host Controller",
+  "PNPClass": "USB",
+  "HardwareID": [
+   "PCI\\VEN_1022&DEV_1118&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_1022&DEV_1118&CC_0C0330"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_0C0330&DT_0"
+  ]
+ },
+ {
+  "Name": "PCI standard host CPU bridge",
+  "PNPClass": "System",
+  "HardwareID": [
+   "PCI\\VEN_1022&DEV_1122&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_1022&DEV_1122&CC_060000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_060000&DT_0"
+  ]
+ }
+]

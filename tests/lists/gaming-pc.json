@@ -1,0 +1,79 @@
+[
+ {
+  "Name": "NVIDIA GeForce RTX 5080",
+  "PNPClass": "Display",
+  "HardwareID": [
+   "PCI\\VEN_10DE&DEV_2C02&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_10DE&DEV_2C02&CC_030000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_030000&DT_0"
+  ]
+ },
+ {
+  "Name": "NVIDIA GeForce GTX 1060 6GB",
+  "PNPClass": "Display",
+  "HardwareID": [
+   "PCI\\VEN_10DE&DEV_1C03&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_10DE&DEV_1C03&CC_030000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_030000&DT_0"
+  ]
+ },
+ {
+  "Name": "AMD Radeon RX 9070 XT",
+  "PNPClass": "Display",
+  "HardwareID": [
+   "PCI\\VEN_1002&DEV_7550&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_1002&DEV_7550&CC_030000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_030000&DT_0"
+  ]
+ },
+ {
+  "Name": "Intel(R) Wi-Fi 7 BE200 320MHz",
+  "PNPClass": "Net",
+  "HardwareID": [
+   "PCI\\VEN_8086&DEV_272B&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_8086&DEV_272B&CC_028000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_028000&DT_0"
+  ]
+ },
+ {
+  "Name": "Realtek Gaming 5GbE Family Controller",
+  "PNPClass": "Net",
+  "HardwareID": [
+   "PCI\\VEN_10EC&DEV_8126&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_10EC&DEV_8126&CC_020000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_020000&DT_0"
+  ]
+ },
+ {
+  "Name": "Intel(R) RST VMD Controller",
+  "PNPClass": "SCSIAdapter",
+  "HardwareID": [
+   "PCI\\VEN_8086&DEV_A77F&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_8086&DEV_A77F&CC_010400"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_010400&DT_0"
+  ]
+ },
+ {
+  "Name": "Intel(R) IPU",
+  "PNPClass": "System",
+  "HardwareID": [
+   "PCI\\VEN_8086&DEV_A75D&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_8086&DEV_A75D&CC_048000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_048000&DT_0"
+  ]
+ }
+]

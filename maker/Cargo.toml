@@ -1,0 +1,19 @@
+[package]
+name = "maker"
+version = "0.0.0"
+edition = "2024"
+publish = false
+description = "Makes tables/linux.txt.gz from the official packages of each Linux system. Not part of the published program."
+
+[dependencies]
+anyhow = "1"
+flate2 = "1"
+liblzma = { version = "0.4", features = ["static"] }
+object = { version = "0.37", default-features = false, features = ["read", "std"] }
+rayon = "1"
+sha2 = "0.10"
+tar = { version = "0.4", default-features = false }
+ureq = "3"
+zstd = "0.13"
+
+[workspace]

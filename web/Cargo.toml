@@ -1,0 +1,22 @@
+[package]
+name = "linuxfit-web"
+version = "0.0.0"
+edition = "2024"
+publish = false
+description = "linuxfit for the browser: kindware.dev/linuxfit. The same engine and tables, as WebAssembly."
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+linuxfit = { path = "..", default-features = false }
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+panic = "abort"
+strip = true
+
+[workspace]

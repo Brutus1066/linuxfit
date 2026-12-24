@@ -1,0 +1,50 @@
+[package]
+name = "linuxfit"
+version = "1.0.0"
+authors = ["LAZYFROG"]
+edition = "2024"
+rust-version = "1.89"
+description = "Will Linux work on this PC? Compares its parts with the driver tables of Mint, Ubuntu, Debian and Fedora."
+repository = "https://github.com/Brutus1066/linuxfit"
+homepage = "https://kindware.dev/linuxfit/"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["linux", "hardware", "drivers", "compatibility", "windows"]
+categories = ["command-line-utilities", "hardware-support"]
+include = ["src/", "tables/", "tests/", "README.md", "CHANGELOG.md", "LICENSE-*", "THIRD-PARTY.md"]
+
+[features]
+default = ["program"]
+# The command line and looking at this computer. Without it, only the engine.
+program = ["dep:anstream", "dep:anstyle", "dep:clap", "dep:windows-sys"]
+
+[[bin]]
+name = "linuxfit"
+required-features = ["program"]
+
+[dependencies]
+anstream = { version = "1.0.1", optional = true }
+anstyle = { version = "1.0.15", optional = true }
+clap = { version = "4.6.10", features = ["derive"], optional = true }
+flate2 = "1.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1.0.157"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", optional = true, features = [
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_Properties",
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Console",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+[workspace]
+exclude = ["maker", "web"]

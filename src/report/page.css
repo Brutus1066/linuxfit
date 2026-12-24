@@ -1,0 +1,33 @@
+:root { color-scheme: light dark; --bg: #fbfaf7; --ink: #1d211c; --soft: #5c645a; --line: #dcdfd6; --card: #fff; --link: #1f5f3a;
+  --ready: #1b6b3a; --check: #6b5200; --step: #7a4300; --missing: #a11f1f; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14171a; --ink: #e8ebe6; --soft: #a3aca0; --line: #30363a; --card: #1b1f23; --link: #8fd3a8;
+    --ready: #7fd09b; --check: #e2c266; --step: #f0ac6a; --missing: #ff9a92; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+main { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { font-size: 1.1rem; font-weight: 600; color: var(--soft); margin: 0; }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 .75rem; }
+a { color: var(--link); }
+small { color: var(--soft); }
+code { font-family: ui-monospace, Consolas, monospace; }
+.lf-answer { font-size: 1.75rem; line-height: 1.25; font-weight: 650; margin: .4rem 0; text-wrap: balance; }
+.lf-pc, .lf-small, footer { color: var(--soft); }
+.lf-small, footer { font-size: .9rem; }
+.lf-systems { list-style: none; margin: 1.75rem 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.lf-systems li { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem; }
+.lf-systems a { display: block; font-weight: 650; }
+.lf-systems p { margin: .35rem 0; }
+.lf-scroll { overflow-x: auto; }
+.lf-parts { width: 100%; border-collapse: collapse; }
+.lf-parts th { text-align: left; font-weight: 600; }
+.lf-parts th, .lf-parts td { padding: .6rem .75rem .6rem 0; vertical-align: top; }
+.lf-parts tbody tr:not(.lf-notes) { border-top: 1px solid var(--line); }
+.lf-parts tbody th small { display: block; font-weight: 400; }
+.lf-notes td { padding-top: 0; color: var(--soft); }
+.lf-notes p { margin: 0 0 .35rem; max-width: 48rem; }
+.lf-v { white-space: nowrap; }
+.lf-ready { color: var(--ready); } .lf-check { color: var(--check); } .lf-step { color: var(--step); } .lf-missing { color: var(--missing); }
+footer { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+@media print { main { max-width: none; padding: 0; } .lf-systems li { break-inside: avoid; } }

@@ -1,0 +1,20 @@
+name: Are the tables current?
+
+# Fails, and so sends a mail to the owner, when one of the systems has a newer
+# installer than the tables were made from.
+on:
+  schedule:
+    - cron: "23 6 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: bash maker/fresh.sh

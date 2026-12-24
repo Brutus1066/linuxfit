@@ -1,0 +1,68 @@
+[
+ {
+  "Name": "NVIDIA GeForce GTX 680",
+  "PNPClass": "Display",
+  "HardwareID": [
+   "PCI\\VEN_10DE&DEV_1180&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_10DE&DEV_1180&CC_030000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_030000&DT_0"
+  ]
+ },
+ {
+  "Name": "Broadcom 802.11ac Network Adapter",
+  "PNPClass": "Net",
+  "HardwareID": [
+   "PCI\\VEN_14E4&DEV_43A0&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_14E4&DEV_43A0&CC_028000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_028000&DT_0"
+  ]
+ },
+ {
+  "Name": "Realtek PCIe GbE Family Controller",
+  "PNPClass": "Net",
+  "HardwareID": [
+   "PCI\\VEN_10EC&DEV_8168&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_10EC&DEV_8168&CC_020000"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_020000&DT_0"
+  ]
+ },
+ {
+  "Name": "Intel(R) Chipset SATA RAID Controller",
+  "PNPClass": "SCSIAdapter",
+  "HardwareID": [
+   "PCI\\VEN_8086&DEV_2822&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_8086&DEV_2822&CC_010400"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_010400&DT_0"
+  ]
+ },
+ {
+  "Name": "High Definition Audio Controller",
+  "PNPClass": "System",
+  "HardwareID": [
+   "PCI\\VEN_8086&DEV_1C20&SUBSYS_00000000&REV_00",
+   "PCI\\VEN_8086&DEV_1C20&CC_040300"
+  ],
+  "CompatibleID": [
+   "PCI\\CC_040300&DT_0"
+  ]
+ },
+ {
+  "Name": "USB Printing Support",
+  "PNPClass": "USB",
+  "HardwareID": [
+   "USB\\VID_04F9&PID_0042&REV_0001&MI_00",
+   "USB\\VID_04F9&PID_0042&MI_00"
+  ],
+  "CompatibleID": [
+   "USB\\Class_07&SubClass_01&Prot_02"
+  ]
+ }
+]
